@@ -110,7 +110,7 @@
     {
       "name": "Pyrexus",
       "url": "https://github.com/Pyrexus/Pyrexus",
-      "language": null,
+      "language": "Python",
       "stars": 0,
       "forks": 0,
       "fork": false,
@@ -210,10 +210,10 @@
   "calendar": {
     "from": "2025-12-06",
     "to": "2026-12-05",
-    "total": 1231,
+    "total": 1232,
     "active_days": 69,
     "categories": {
-      "commits": 1080,
+      "commits": 1081,
       "repositories": 21,
       "pull_requests": 130
     },
@@ -3351,12 +3351,12 @@
       },
       {
         "date": "2026-12-05",
-        "count": 37,
+        "count": 38,
         "level": 4,
         "x": 52,
         "y": 6,
         "categories": {
-          "commits": 28,
+          "commits": 29,
           "pull_requests": 8,
           "repositories": 1
         }
