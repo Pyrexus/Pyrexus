@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-labelledby="title description">
+  <title id="title">Pyrexus</title>
+  <desc id="description">A restrained engineering portfolio masthead in charcoal, sage, and violet.</desc>
+  <rect x="0.5" y="0.5" width="879" height="195" rx="14" fill="#0d1117" stroke="#26313b"/>
+  <path d="M34 34h40" stroke="#70d8c0" stroke-width="3"/>
+  <text x="88" y="39" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2" fill="#9aa8b6">SOFTWARE / PUBLIC WORK</text>
+  <text x="30" y="133" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="82" font-weight="650" letter-spacing="-4" fill="#e6edf3">Pyrexus</text>
+  <text x="36" y="167" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#9aa8b6">BROWSER · EDGE · ANDROID</text>
+  <g transform="translate(670 61)" fill="none" stroke-width="1.5">
+    <rect x="0" y="0" width="70" height="70" rx="9" stroke="#22746d"/>
+    <rect x="28" y="23" width="70" height="70" rx="9" fill="#0d1117" stroke="#c2a6f5"/>
+    <rect x="56" y="46" width="70" height="70" rx="9" fill="#0d1117" stroke="#70d8c0"/>
+    <path d="M76 81h30m-30 8h19" stroke="#70d8c0" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "pyrexus-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public-only GitHub profile assets for Pyrexus",
+  "scripts": {
+    "snake": "node scripts/generate-snake.mjs",
+    "validate": "python3 scripts/validate_profile.py"
+  },
+  "dependencies": {
+    "generate-snake-animation": "3.5.0"
+  }
+}

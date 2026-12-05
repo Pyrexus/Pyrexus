@@ -1,0 +1,99 @@
+name: Refresh public profile assets
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/**
+      - tests/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/profile-assets.yml
+  pull_request:
+    paths:
+      - README.md
+      - assets/**
+      - docs/**
+      - scripts/**
+      - tests/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/profile-assets.yml
+
+permissions: {}
+
+concurrency:
+  group: profile-assets-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Generate and validate public assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - name: Check out source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install pinned snake generator
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Test public data filtering
+        run: python3 -m unittest discover -s tests -v
+      - name: Collect verified public contributions
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/collect_public.py
+      - name: Generate light and dark contribution snakes
+        run: npm run snake
+      - name: Validate profile and generated SVGs
+        run: npm run validate
+      - name: Preserve generated public files
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
+        with:
+          name: public-profile-assets
+          path: output/
+          retention-days: 7
+          if-no-files-found: error
+
+  publish:
+    name: Publish verified assets
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out latest profile
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+      - name: Download verified public files
+        uses: actions/download-artifact@018cc2cf5baa6db3ef3c5f8a56943fffe632ef53
+        with:
+          name: public-profile-assets
+          path: output/
+      - name: Commit changed generated assets
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- output/
+          if git diff --cached --quiet; then
+            echo 'Public profile assets are already current.'
+            exit 0
+          fi
+          git commit -m 'chore(profile): refresh verified public activity assets'
+          git push origin HEAD:main
