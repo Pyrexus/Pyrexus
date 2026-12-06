@@ -77,7 +77,7 @@ Also contributed [UI improvements](https://github.com/nub-coders/zipper/pull/4) 
   </picture>
 </details>
 
-<sub>Refreshed daily from public GitHub activity. [Statistics & methodology](output/statistics.md) · [All contributions](https://github.com/pulls?q=is%3Apr+author%3APyrexus+is%3Apublic)</sub>
+<sub>Refreshed daily from public GitHub activity. [Statistics & methodology](output/statistics.md) · [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3APyrexus+is%3Apublic)</sub>
 
 ## Connect
 
