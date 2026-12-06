@@ -1,46 +1,39 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Pyrexus — software for the browser, the edge, and Android" src="assets/hero-light.svg" width="100%">
+  <img src="assets/hero-light.svg" width="100%" alt="Hey, I'm Ayush — Pyrexus. I build Android apps, web tools, and automation.">
 </picture>
 
-<h3 align="center">Ayush · Android, web, and automation.</h3>
+I'm the developer behind **[Quanta Share](https://github.com/Pyrexus/Quanta-Share-Android)** and a contributor to **[LastWave](https://github.com/Clash-Projects/LastWave-Native)** at [Clash Projects](https://github.com/Clash-Projects). I work across Kotlin, TypeScript, and Python, from the interface to the services behind it.
 
-<p align="center">
-  I build practical apps, offline-first tools, and serverless systems.<br>
-  Kotlin, TypeScript, and Python · Open-source contributor at <a href="https://github.com/Clash-Projects">Clash Projects</a>
+<p>
+  <a href="#projects--contributions">My work</a> &nbsp; / &nbsp;
+  <a href="#open-source">Open source</a> &nbsp; / &nbsp;
+  <a href="#on-github">Activity</a> &nbsp; / &nbsp;
+  <a href="https://github.com/Pyrexus?tab=repositories&amp;type=public">All repositories ↗</a>
 </p>
 
-<p align="center">
-  <a href="#main-projects">Projects</a> &nbsp; · &nbsp;
-  <a href="#open-source">Open source</a> &nbsp; · &nbsp;
-  <a href="#github-activity">GitHub activity</a> &nbsp; · &nbsp;
-  <a href="#connect">Connect</a>
-</p>
+## Projects & contributions
 
-## Main projects
+<a href="https://github.com/Pyrexus/Quanta-Share-Android"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-quanta-dark.svg"><img src="assets/project-quanta-light.svg" width="410" alt="Quanta Share Android — file sharing with resumable transfers and verified downloads. Kotlin and Jetpack Compose; MIT licensed."></picture></a>
+<a href="https://github.com/Clash-Projects/LastWave-Native"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lastwave-dark.svg"><img src="assets/project-lastwave-light.svg" width="410" alt="LastWave — I contribute playback, lyrics, and scrobbling improvements across Native, Desktop, and CLI."></picture></a>
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [Quanta Share Android](https://github.com/Pyrexus/Quanta-Share-Android) | File sharing with resumable transfers and verified downloads. **Now open source.** | Kotlin · Jetpack Compose |
-| [Financial Ledger](https://github.com/Pyrexus/financial-ledger) | Offline-first transaction ledger with instant local saves and cloud sync. | React · TypeScript · Cloudflare |
-| [Chess Vision Coach](https://github.com/Pyrexus/Chess-machine) | Camera-based chess assistance using board detection and Stockfish analysis. | Python · OpenCV · FastAPI |
-| [GitPulse](https://github.com/Pyrexus/gitpulse) | GitHub events, CI updates, and releases in Telegram, with replies back to GitHub. | Python · aiogram · PostgreSQL |
-| [TG AI Userbot](https://github.com/Pyrexus/tg-ai-userbot) | Telegram AI assistant with web search and encrypted sessions. | TypeScript · Workers · Durable Objects |
-| [Hot Wheels 3D Universe](https://github.com/Pyrexus/hot-wheels-3d-universe) | Interactive car collection, customization, and a miniature racing circuit. [Live demo ↗](https://hotwheels3.pages.dev) | React · Three.js · WebGL |
-| [Sentinel](https://github.com/Pyrexus/Sentinal) | Digital-safety learning app with message-risk assistance and a phishing practice lab. | React · Hono · PostgreSQL |
+<a href="https://github.com/Pyrexus/Chess-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-chess-dark.svg"><img src="assets/project-chess-light.svg" width="410" alt="Chess Vision Coach — camera-based chess guidance with Stockfish, OpenCV, and FastAPI."></picture></a>
+<a href="https://github.com/Pyrexus/financial-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ledger-dark.svg"><img src="assets/project-ledger-light.svg" width="410" alt="Financial Ledger — offline-first transaction tracking with local saves and cloud sync. React, TypeScript, and Cloudflare."></picture></a>
+
+<a href="https://github.com/Pyrexus/tg-ai-userbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-userbot-dark.svg"><img src="assets/project-userbot-light.svg" width="410" alt="TG AI Userbot — Telegram AI assistant with web search and encrypted sessions. TypeScript, Cloudflare Workers, and Durable Objects."></picture></a>
+<a href="https://github.com/Pyrexus/gitpulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gitpulse-dark.svg"><img src="assets/project-gitpulse-light.svg" width="410" alt="GitPulse — GitHub events, CI, and releases in Telegram, with replies back to GitHub. Python, aiogram, and PostgreSQL."></picture></a>
+
+Also built **[Hot Wheels 3D](https://github.com/Pyrexus/hot-wheels-3d-universe)** — explore, customize, and race miniature cars ([try it ↗](https://hotwheels3.pages.dev)) — and **[Sentinel](https://github.com/Pyrexus/Sentinal)**, a digital-safety learning app.
 
 ## Open source
 
-**[Clash Projects](https://github.com/Clash-Projects) · Public member & LastWave contributor**
+**[Clash Projects](https://github.com/Clash-Projects) · LastWave Native / [Desktop](https://github.com/Clash-Projects/LastWave-Desktop) / [CLI](https://github.com/Clash-Projects/LastWave-CLI)**
 
-I contribute to [LastWave Native](https://github.com/Clash-Projects/LastWave-Native), [Desktop](https://github.com/Clash-Projects/LastWave-Desktop), and [CLI](https://github.com/Clash-Projects/LastWave-CLI), working on playback, scrobbling, synchronized lyrics, and UI.
+My merged contributions include [Android Auto](https://github.com/Clash-Projects/LastWave-Native/pull/822), [ListenBrainz & Libre.fm scrobbling](https://github.com/Clash-Projects/LastWave-Native/pull/711), [lyrics providers](https://github.com/Clash-Projects/LastWave-Native/pull/849), and [desktop scrobbler fixes](https://github.com/Clash-Projects/LastWave-Desktop/pull/167). I've also contributed [UI improvements](https://github.com/nub-coders/zipper/pull/4) to [nub-coders/zipper](https://github.com/nub-coders/zipper).
 
-Merged work: [Android Auto](https://github.com/Clash-Projects/LastWave-Native/pull/822) · [ListenBrainz & Libre.fm](https://github.com/Clash-Projects/LastWave-Native/pull/711) · [Lyrics providers](https://github.com/Clash-Projects/LastWave-Native/pull/849) · [Desktop scrobbler fixes](https://github.com/Clash-Projects/LastWave-Desktop/pull/167)
-
-Also contributed [UI improvements](https://github.com/nub-coders/zipper/pull/4) to [nub-coders/zipper](https://github.com/nub-coders/zipper).
-
-## Toolkit
+## Tools I reach for
 
 <p>
   <img alt="Kotlin" src="assets/badges/kotlin.svg" height="28">
@@ -51,36 +44,22 @@ Also contributed [UI improvements](https://github.com/nub-coders/zipper/pull/4) 
   <img alt="PostgreSQL" src="assets/badges/postgresql.svg" height="28">
 </p>
 
-## GitHub activity
+## On GitHub
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="output/overview-dark.svg">
-  <img alt="Public GitHub statistics for Pyrexus" src="output/overview-light.svg" width="420">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="output/languages-dark.svg">
-  <img alt="Primary languages across public repositories" src="output/languages-light.svg" width="420">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="output/activity-dark.svg">
-  <img alt="Contribution graph of verified public GitHub activity" src="output/activity-light.svg" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="output/overview-dark.svg"><img src="output/overview-light.svg" width="410" alt="Pyrexus's public repository and merged pull-request statistics, refreshed daily."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="output/languages-dark.svg"><img src="output/languages-light.svg" width="410" alt="Primary languages across Pyrexus's public projects, refreshed daily."></picture>
 
 <details>
-  <summary>Watch the contribution snake</summary>
+  <summary>Contribution calendar & animated snake</summary>
   <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="output/github-contribution-grid-snake.svg">
-    <img alt="Animated snake through Pyrexus's public contribution grid" src="output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="output/activity-dark.svg"><img src="output/activity-light.svg" width="100%" alt="A year of verified public GitHub contributions."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="output/github-contribution-grid-snake-dark.svg"><img src="output/github-contribution-grid-snake.svg" width="100%" alt="An animated snake follows Pyrexus's public contribution grid."></picture>
 </details>
 
-<sub>Refreshed daily from public GitHub activity. [Statistics & methodology](output/statistics.md) · [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3APyrexus+is%3Apublic)</sub>
+<sub>Public activity only · [Statistics & methodology](output/statistics.md) · [Browse my pull requests](https://github.com/pulls?q=is%3Apr+author%3APyrexus+is%3Apublic)</sub>
 
-## Connect
+---
 
-For questions or collaboration, open an issue or discussion in the relevant project.
+Have an idea, a bug, or something to build together? Start an issue or discussion in the relevant project.
 
-[All projects](https://github.com/Pyrexus?tab=repositories&type=public) · [Quanta API docs](https://pyrexus.github.io/Quanta-Cloud-Docs/) · [Profile sources](docs/PUBLIC-AUDIT.md)
+[Quanta API docs](https://pyrexus.github.io/Quanta-Cloud-Docs/) · [All projects](https://github.com/Pyrexus?tab=repositories&type=public) · [About this profile](docs/PROFILE-DESIGN.md)

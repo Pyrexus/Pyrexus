@@ -23,12 +23,12 @@ CONNECTIONS = {
     "repositoryContributions": f"repository {{ {REPOSITORY_FIELDS} }}",
 }
 COLORS = {
-    "TypeScript": "#3178c6",
-    "Python": "#d5ab43",
-    "JavaScript": "#d3b828",
-    "HTML": "#e06446",
-    "Kotlin": "#9872e8",
-    "Rust": "#b87657",
+    "TypeScript": ("#9A451C", "#FFB482"),
+    "Python": ("#246C67", "#90D5CD"),
+    "JavaScript": ("#8B661D", "#E4CE94"),
+    "HTML": ("#A64D3E", "#D68D7A"),
+    "Kotlin": ("#71569A", "#B9A5D5"),
+    "Rust": ("#3F6978", "#8CABB5"),
 }
 
 
@@ -229,11 +229,11 @@ def collect_calendar(now):
 
 
 def svg_document(width, height, title, description, content, dark):
-    background, border, foreground, muted = ("#0d1117", "#26313b", "#e6edf3", "#9aa8b6") if dark else ("#ffffff", "#dbe3e8", "#172a3a", "#526575")
+    background, border, foreground, muted, accent = ("#141619", "#30343B", "#F6F1E9", "#ADB1B9", "#FFB482") if dark else ("#FBF7F1", "#DED7CE", "#262A2D", "#63686D", "#9A451C")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">
 <title id="title">{html.escape(title)}</title><desc id="description">{html.escape(description)}</desc>
-<style>text{{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:{foreground}}}.muted{{fill:{muted}}}.mono{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}}</style>
-<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="{background}" stroke="{border}"/>
+<style>text{{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:{foreground}}}.muted{{fill:{muted}}}.accent{{fill:{accent}}}.mono{{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1px}}</style>
+<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="16" fill="{background}" stroke="{border}"/>
 {content}
 </svg>\n'''
 
@@ -243,7 +243,7 @@ def render_cards(data):
     date = data["generated_on"]
     for dark in (False, True):
         theme = "dark" if dark else "light"
-        content = '<text x="24" y="34" font-size="17" font-weight="650">Public GitHub</text>'
+        content = '<text x="24" y="34" font-size="16" font-weight="600">Public GitHub</text>'
         values = [
             ("Repositories", metrics["public_repositories"]),
             ("Merged public PRs", metrics["merged_pull_requests"]),
@@ -253,31 +253,31 @@ def render_cards(data):
         for index, (label, value) in enumerate(values):
             position_x = 24 + (index % 2) * 208
             position_y = 88 + (index // 2) * 77
-            content += f'<text x="{position_x}" y="{position_y}" font-size="32" font-weight="650">{value:,}</text><text class="muted" x="{position_x}" y="{position_y + 21}" font-size="12">{html.escape(label)}</text>'
+            content += f'<text x="{position_x}" y="{position_y}" class="accent" font-size="36" font-weight="600" letter-spacing="-1">{value:,}</text><text class="muted" x="{position_x}" y="{position_y + 21}" font-size="12">{html.escape(label)}</text>'
         content += f'<text class="muted mono" x="24" y="220" font-size="10">GITHUB API / {date} UTC</text>'
         description = "; ".join(f"{value} {label}" for label, value in values)
         (OUTPUT / f"overview-{theme}.svg").write_text(svg_document(420, 242, "Pyrexus public GitHub statistics", description, content, dark))
-        content = '<text x="24" y="34" font-size="17" font-weight="650">Languages across projects</text>'
+        content = '<text x="24" y="34" font-size="16" font-weight="600">Languages across projects</text>'
         languages = data["languages"]
         language_total = sum(languages.values())
         position_x = 24.0
         for language, count in languages.items():
             segment_width = 372 * count / max(language_total, 1)
-            color = COLORS.get(language, "#75909c")
+            color = COLORS.get(language, ("#63686D", "#ADB1B9"))[int(dark)]
             content += f'<rect x="{position_x:.2f}" y="53" width="{segment_width:.2f}" height="8" fill="{color}"/>'
             position_x += segment_width
         for index, (language, count) in enumerate(languages.items()):
             position_x = 24 + (index % 2) * 208
             position_y = 92 + (index // 2) * 32
-            color = COLORS.get(language, "#75909c")
+            color = COLORS.get(language, ("#63686D", "#ADB1B9"))[int(dark)]
             share = 100 * count / max(language_total, 1)
             content += f'<circle cx="{position_x + 4}" cy="{position_y - 4}" r="4" fill="{color}"/><text x="{position_x + 17}" y="{position_y}" font-size="12">{html.escape(language)} · {share:.0f}%</text>'
         content += f'<text class="muted" x="24" y="201" font-size="11">Primary language per repository · {language_total} projects</text><text class="muted mono" x="24" y="220" font-size="10">PUBLIC SOURCE / {date} UTC</text>'
         description = "; ".join(f"{language}: {count} repositories" for language, count in languages.items())
         (OUTPUT / f"languages-{theme}.svg").write_text(svg_document(420, 242, "Primary languages in Pyrexus public repositories", description, content, dark))
         calendar = data["calendar"]
-        palette = ["#161b22", "#173f42", "#22746d", "#39a797", "#70d8c0"] if dark else ["#edf2f4", "#cde8e1", "#91cbbb", "#4da78f", "#25735f"]
-        content = f'<text x="24" y="32" font-size="17" font-weight="650">Public contributions</text><text class="muted" x="24" y="53" font-size="11">{calendar["total"]:,} contributions · {calendar["active_days"]} active days · {calendar["from"]} to {calendar["to"]}</text>'
+        palette = ["#1D2025", "#284943", "#39716A", "#63A79D", "#90D5CD"] if dark else ["#F1ECE5", "#D8E7DE", "#A3CBC0", "#5B9B8B", "#246C67"]
+        content = f'<text x="24" y="32" font-size="16" font-weight="600">Public contributions</text><text class="muted" x="24" y="53" font-size="11">{calendar["total"]:,} contributions · {calendar["active_days"]} active days · {calendar["from"]} to {calendar["to"]}</text>'
         previous_month = None
         for cell in calendar["cells"]:
             position_x = 54 + cell["x"] * 15

@@ -1,15 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-labelledby="title description">
-  <title id="title">Pyrexus</title>
-  <desc id="description">A restrained engineering portfolio masthead in ink, sage, and violet.</desc>
-  <rect x="0.5" y="0.5" width="879" height="195" rx="14" fill="#f7f9fa" stroke="#dbe3e8"/>
-  <path d="M34 34h40" stroke="#25735f" stroke-width="3"/>
-  <text x="88" y="39" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2" fill="#526575">SOFTWARE / PUBLIC WORK</text>
-  <text x="30" y="133" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="82" font-weight="650" letter-spacing="-4" fill="#172a3a">Pyrexus</text>
-  <text x="36" y="167" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing="1.5" fill="#526575">BROWSER · EDGE · ANDROID</text>
-  <g transform="translate(670 61)" fill="none" stroke-width="1.5">
-    <rect x="0" y="0" width="70" height="70" rx="9" stroke="#91cbbb"/>
-    <rect x="28" y="23" width="70" height="70" rx="9" fill="#f7f9fa" stroke="#9872b8"/>
-    <rect x="56" y="46" width="70" height="70" rx="9" fill="#f7f9fa" stroke="#25735f"/>
-    <path d="M76 81h30m-30 8h19" stroke="#25735f" stroke-linecap="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="292" viewBox="0 0 880 292" role="img" aria-labelledby="title">
+<title id="title">Hey, I&#x27;m Ayush. Pyrexus — Android, web, and automation.</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}</style>
+<rect width="880" height="292" rx="24" fill="#FBF7F1"/><path d="M32 32h28" stroke="#9A451C" stroke-width="3"/><text x="72" y="36" font-size="12" font-weight="400" fill="#63686D" class="mono" letter-spacing="1.2">AYUSH K / @PYREXUS</text><text x="32" y="84" font-size="23" font-weight="400" fill="#63686D" >Hey, I&#x27;m</text><text x="27" y="169" font-size="96" font-weight="650" fill="#262A2D" letter-spacing="-5">Ayush.</text><path d="M35 185h97" stroke="#9A451C" stroke-width="5" stroke-linecap="round"/><text x="34" y="219" font-size="18" font-weight="400" fill="#262A2D" >I build apps, bots, and the systems behind them.</text><rect x="34" y="242" width="102" height="28" rx="14" fill="#F8DFCB"/><text x="50" y="260" font-size="10" font-weight="400" fill="#9A451C" class="mono" letter-spacing="1.2">ANDROID</text><rect x="146" y="242" width="72" height="28" rx="14" fill="#DDECE6"/><text x="162" y="260" font-size="10" font-weight="400" fill="#246C67" class="mono" letter-spacing="1.2">WEB</text><rect x="228" y="242" width="138" height="28" rx="14" fill="#E1E7F4"/><text x="244" y="260" font-size="10" font-weight="400" fill="#405E9B" class="mono" letter-spacing="1.2">AUTOMATION</text><g transform="translate(634 38)"><circle cx="105" cy="105" r="97" fill="none" stroke="#DED7CE"/><circle cx="105" cy="105" r="72" fill="none" stroke="#DED7CE" stroke-dasharray="3 8"/><path d="M66 170V40h65c49 0 49 70 0 70H86" fill="none" stroke="#9A451C" stroke-width="24" stroke-linejoin="round"/><path d="M115 145h53m-15-15 15 15-15 15" fill="none" stroke="#246C67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="77" r="8" fill="#246C67"/><circle cx="168" cy="31" r="5" fill="#405E9B"/></g><text x="666" y="271" font-size="10" font-weight="400" fill="#63686D" class="mono" letter-spacing="1.2">BUILD. LEARN. SHARE.</text>
 </svg>

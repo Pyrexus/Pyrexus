@@ -72,12 +72,12 @@ try {
       sizeCell: 16,
       sizeDot: 12,
       sizeDotBorderRadius: 2,
-      colorDotBorder: dark ? '#26313b' : '#dbe3e8',
-      colorEmpty: dark ? '#161b22' : '#edf2f4',
+      colorDotBorder: dark ? '#30343B' : '#DED7CE',
+      colorEmpty: dark ? '#1D2025' : '#F1ECE5',
       colorDots: dark
-        ? { 1: '#173f42', 2: '#22746d', 3: '#39a797', 4: '#70d8c0' }
-        : { 1: '#cde8e1', 2: '#91cbbb', 3: '#4da78f', 4: '#25735f' },
-      colorSnake: dark ? '#c2a6f5' : '#6e4c9a',
+        ? { 1: '#284943', 2: '#39716A', 3: '#63A79D', 4: '#90D5CD' }
+        : { 1: '#D8E7DE', 2: '#A3CBC0', 3: '#5B9B8B', 4: '#246C67' },
+      colorSnake: dark ? '#FFB482' : '#9A451C',
     },
     animationOptions: { stepDurationMs: 100, frameByStep: 1 },
   })));
