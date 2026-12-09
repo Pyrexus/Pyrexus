@@ -1,14 +1,14 @@
 # Public GitHub statistics
 
-Updated **2026-12-08 UTC** from GitHub's REST and GraphQL APIs.
+Updated **2026-12-09 UTC** from GitHub's REST and GraphQL APIs.
 
 | Metric | Count |
 | :--- | ---: |
 | Public repositories owned by Pyrexus | 22 |
 | Stars on owned public repositories | 3 |
 | Forks of owned public repositories | 1 |
-| Public authored pull requests, all time | 148 |
-| Merged public authored pull requests, all time | 134 |
+| Public authored pull requests, all time | 149 |
+| Merged public authored pull requests, all time | 135 |
 
 ## Most-used primary languages
 
@@ -24,14 +24,14 @@ Each public repository with a primary language contributes one observation. The 
 
 ## Public contribution activity
 
-Period: **2025-12-09 through 2026-12-08**, in UTC.
+Period: **2025-12-10 through 2026-12-09**, in UTC.
 
-**1,372 public contributions** across **73 active days**.
+**1,377 public contributions** across **74 active days**.
 
 | Type | Count |
 | :--- | ---: |
-| Commits | 1202 |
-| Pull Requests | 148 |
+| Commits | 1206 |
+| Pull Requests | 149 |
 | Repositories | 22 |
 
 ## Methodology
