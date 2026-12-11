@@ -1,6 +1,6 @@
 # Public GitHub statistics
 
-Updated **2026-12-10 UTC** from GitHub's REST and GraphQL APIs.
+Updated **2026-12-11 UTC** from GitHub's REST and GraphQL APIs.
 
 | Metric | Count |
 | :--- | ---: |
@@ -24,7 +24,7 @@ Each public repository with a primary language contributes one observation. The 
 
 ## Public contribution activity
 
-Period: **2025-12-11 through 2026-12-10**, in UTC.
+Period: **2025-12-12 through 2026-12-11**, in UTC.
 
 **1,424 public contributions** across **75 active days**.
 
