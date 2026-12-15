@@ -1,14 +1,14 @@
 # Public GitHub statistics
 
-Updated **2026-12-13 UTC** from GitHub's REST and GraphQL APIs.
+Updated **2026-12-15 UTC** from GitHub's REST and GraphQL APIs.
 
 | Metric | Count |
 | :--- | ---: |
-| Public repositories owned by Pyrexus | 22 |
-| Stars on owned public repositories | 6 |
+| Public repositories owned by Pyrexus | 23 |
+| Stars on owned public repositories | 7 |
 | Forks of owned public repositories | 1 |
-| Public authored pull requests, all time | 158 |
-| Merged public authored pull requests, all time | 142 |
+| Public authored pull requests, all time | 161 |
+| Merged public authored pull requests, all time | 146 |
 
 ## Most-used primary languages
 
@@ -16,23 +16,23 @@ Each public repository with a primary language contributes one observation. The 
 
 | Language | Public repositories | Share |
 | :--- | ---: | ---: |
-| TypeScript | 7 | 35.0% |
-| Python | 6 | 30.0% |
-| JavaScript | 3 | 15.0% |
-| HTML | 2 | 10.0% |
-| Kotlin | 2 | 10.0% |
+| TypeScript | 8 | 38.1% |
+| Python | 6 | 28.6% |
+| JavaScript | 3 | 14.3% |
+| HTML | 2 | 9.5% |
+| Kotlin | 2 | 9.5% |
 
 ## Public contribution activity
 
-Period: **2025-12-14 through 2026-12-13**, in UTC.
+Period: **2025-12-16 through 2026-12-15**, in UTC.
 
-**1,428 public contributions** across **77 active days**.
+**1,446 public contributions** across **78 active days**.
 
 | Type | Count |
 | :--- | ---: |
-| Commits | 1248 |
-| Pull Requests | 158 |
-| Repositories | 22 |
+| Commits | 1262 |
+| Pull Requests | 161 |
+| Repositories | 23 |
 
 ## Methodology
 
