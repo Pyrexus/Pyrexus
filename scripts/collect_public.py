@@ -43,6 +43,7 @@ def api(path, payload=None):
             input=json.dumps(payload) if payload is not None else None,
             capture_output=True,
             text=True,
+            encoding="utf-8",
             check=False,
         )
         if result.returncode:
@@ -256,7 +257,7 @@ def render_cards(data):
             content += f'<text x="{position_x}" y="{position_y}" class="accent" font-size="36" font-weight="600" letter-spacing="-1">{value:,}</text><text class="muted" x="{position_x}" y="{position_y + 21}" font-size="12">{html.escape(label)}</text>'
         content += f'<text class="muted mono" x="24" y="220" font-size="10">GITHUB API / {date} UTC</text>'
         description = "; ".join(f"{value} {label}" for label, value in values)
-        (OUTPUT / f"overview-{theme}.svg").write_text(svg_document(420, 242, "Pyrexus public GitHub statistics", description, content, dark))
+        (OUTPUT / f"overview-{theme}.svg").write_text(svg_document(420, 242, "Pyrexus public GitHub statistics", description, content, dark), encoding="utf-8")
         content = '<text x="24" y="34" font-size="16" font-weight="600">Languages across projects</text>'
         languages = data["languages"]
         language_total = sum(languages.values())
@@ -274,7 +275,7 @@ def render_cards(data):
             content += f'<circle cx="{position_x + 4}" cy="{position_y - 4}" r="4" fill="{color}"/><text x="{position_x + 17}" y="{position_y}" font-size="12">{html.escape(language)} · {share:.0f}%</text>'
         content += f'<text class="muted" x="24" y="201" font-size="11">Primary language per repository · {language_total} projects</text><text class="muted mono" x="24" y="220" font-size="10">PUBLIC SOURCE / {date} UTC</text>'
         description = "; ".join(f"{language}: {count} repositories" for language, count in languages.items())
-        (OUTPUT / f"languages-{theme}.svg").write_text(svg_document(420, 242, "Primary languages in Pyrexus public repositories", description, content, dark))
+        (OUTPUT / f"languages-{theme}.svg").write_text(svg_document(420, 242, "Primary languages in Pyrexus public repositories", description, content, dark), encoding="utf-8")
         calendar = data["calendar"]
         palette = ["#1D2025", "#284943", "#39716A", "#63A79D", "#90D5CD"] if dark else ["#F1ECE5", "#D8E7DE", "#A3CBC0", "#5B9B8B", "#246C67"]
         content = f'<text x="24" y="32" font-size="16" font-weight="600">Public contributions</text><text class="muted" x="24" y="53" font-size="11">{calendar["total"]:,} contributions · {calendar["active_days"]} active days · {calendar["from"]} to {calendar["to"]}</text>'
@@ -291,7 +292,7 @@ def render_cards(data):
         for weekday, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
             content += f'<text class="muted" x="24" y="{92 + weekday * 15}" font-size="9">{label}</text>'
         content += '<text class="muted" x="54" y="211" font-size="10">Verified public contributions only · color intensity uses public daily counts</text>'
-        (OUTPUT / f"activity-{theme}.svg").write_text(svg_document(880, 230, "Pyrexus public contribution calendar", "A dated contribution grid built only from accessible public repositories.", content, dark))
+        (OUTPUT / f"activity-{theme}.svg").write_text(svg_document(880, 230, "Pyrexus public contribution calendar", "A dated contribution grid built only from accessible public repositories.", content, dark), encoding="utf-8")
 
 
 def write_statistics(data):
@@ -315,7 +316,7 @@ def write_statistics(data):
     lines += ["", "## Public contribution activity", "", f"Period: **{calendar['from']} through {calendar['to']}**, in UTC.", "", f"**{calendar['total']:,} public contributions** across **{calendar['active_days']} active days**.", "", "| Type | Count |", "| :--- | ---: |"]
     lines += [f"| {category.replace('_', ' ').title()} | {count} |" for category, count in sorted(calendar["categories"].items())]
     lines += ["", "## Methodology", "", "Repository metrics use the public user-repositories endpoint with an explicit public-visibility filter. PR counts use `author:Pyrexus is:pr is:public`, plus `is:merged` for merged PRs. Organization repository stars are not attributed to the profile owner.", "", "The calendar is rebuilt from GitHub's dated commit, pull-request, issue, review, and repository contribution records. A record is accepted only when `isRestricted` is false and its repository's `isPrivate` field is false. Restricted records and aggregate restricted counts are never stored. Commit counts come from GitHub's `commitCount`; other contribution records count once each. Monthly queries and connection pagination prevent silent truncation. GitHub determines contribution eligibility and attribution.", "", "The static graph and the snake share the same 365-day public-only data. Cell intensity uses quartiles of positive daily public counts. GitHub's combined profile calendar may differ. The generated assets are committed to this repository and remain available if an API request or workflow later fails.", "", "[Full public JSON](profile.json) · [Profile](../README.md) · [Maintenance](../docs/MAINTENANCE.md)", ""]
-    (OUTPUT / "statistics.md").write_text("\n".join(lines))
+    (OUTPUT / "statistics.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def main():
@@ -341,7 +342,7 @@ def main():
         "calendar": collect_calendar(now),
     }
     OUTPUT.mkdir(exist_ok=True)
-    (OUTPUT / "profile.json").write_text(json.dumps(data, indent=2) + "\n")
+    (OUTPUT / "profile.json").write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     render_cards(data)
     write_statistics(data)
     print(f"Collected {len(repositories)} public repositories and {data['calendar']['total']} public contributions")

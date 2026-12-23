@@ -1,115 +1,107 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="output/hero-mobile-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: light)" srcset="output/hero-mobile-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="output/hero-desktop-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="output/hero-desktop-light-still.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="output/hero-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="output/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="output/hero-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="output/hero-desktop-light.svg">
+  <img src="output/hero-desktop-light.svg" width="100%" alt="Hi, I'm Ayush K. I build Android apps, web apps, backends and APIs, Telegram bots, AI tools, 3D for the browser. First-year B.Tech student in Computer Engineering.">
+</picture>
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · pyrexus</sub></p>
-<h1>𝗔𝘆𝘂𝘀𝗵 𝗞</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<br>
 
-<p><a href="https://github.com/pyrexus">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/207449323?u=6b857e9a7f4506f4292e96ed3507bf64cc25bfda&amp;v=4" width="180" alt="𝗔𝘆𝘂𝘀𝗵 𝗞 GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+I like knowing how things work underneath, so I build whole systems: the interface, the API, the database and the server it runs on. Right now I'm most interested in AI and RAG, system architecture, and Linux and cloud infrastructure. I learn by building real projects, and I'm open to **jobs, freelance work and open source**.
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · Python · Kotlin</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>23 repositories · 11 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>2,415 contributions · 153 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Building useful software and sharing the work in public.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>23</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>2,415</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>25</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pyrexus"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="𝗔𝘆𝘂𝘀𝗵 𝗞 GitHub proof metrics" />
-</picture></a>
+<p>
+<a href="https://github.com/Pyrexus?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-repos-dark.svg"><img src="assets/button-repos-light.svg" height="42" alt="View all my repositories"></picture></a>
+<a href="https://t.me/pyrexus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-telegram-dark.svg"><img src="assets/button-telegram-light.svg" height="42" alt="Telegram"></picture></a>
+<a href="https://linkedin.com/in/ayush-kadam-220523447"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="mailto:100coldice@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="42" alt="Email"></picture></a>
 </p>
 
-<h2>Selected work</h2>
+<br>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+## My stack
+
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&repos=pyrexus%2FLastWave-Native%2Cpyrexus%2FLastWave-CLI%2Cpyrexus%2Fjiosavan%2Cpyrexus%2Ffinancial-ledger&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&repos=pyrexus%2FLastWave-Native%2Cpyrexus%2FLastWave-CLI%2Cpyrexus%2Fjiosavan%2Cpyrexus%2Ffinancial-ledger&v=recruiter-projects-1&mode=dark" width="100%" alt="𝗔𝘆𝘂𝘀𝗵 𝗞 selected projects" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-desktop-light.svg">
+  <img src="assets/stack-desktop-light.svg" width="100%" alt="Languages: Python, TypeScript, Kotlin, JavaScript, Java, Dart, Go, Rust, C, C++. Mobile: Android, Jetpack Compose, Material 3, Flutter. Frontend: React, HTML5, CSS3, Three.js, WebGL, Phaser. Backend: Node.js, FastAPI, Hono, REST APIs, WebSockets, Async programming, Telegram Bot API, aiogram, grammY. AI: LLM integrations, RAG pipelines, Neural networks, Machine learning, Prompt engineering, Model orchestration, Groq, Gemini, OpenCV. Data: PostgreSQL, MongoDB, Redis, SQLAlchemy. Cloud: Cloudflare Workers, Cloudflare Pages, Railway, Docker, Nginx, CI/CD, Serverless, Reverse proxies, VPS, SSH, DNS. Tools: Linux, Fedora, Ubuntu, Termux, Git, GitHub CLI, npm, VS Code, Codex CLI.">
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Clash-Projects/LastWave-Native">LastWave-Native</a></h3>
-<p>Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons &amp; advanced audiophile features.</p>
-<p><sub>Kotlin · ⭐ 6,430 · 🍴 283</sub></p>
-<p><a href="https://github.com/Clash-Projects/LastWave-Native">Read the repository →</a></p>
-</td>
-</tr>
-</table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Clash-Projects/LastWave-CLI">LastWave-CLI</a></h3><p>A music-first terminal experience. YouTube Music, your lossless library, and precise audio control built in Rust for Windows, Linux, and macOS.</p><p><sub>Rust · ⭐ 19</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Pyrexus/jiosavan">jiosavan</a></h3><p>Unofficial JioSaavn API</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Pyrexus/financial-ledger">financial-ledger</a></h3><p>A private, offline-first financial ledger PWA for tracking daily currency-exchange trades. Built with React, TypeScript, and Cloudflare Workers + D1 +</p><p><sub>TypeScript · ⭐ 1</sub></p></td>
-</tr>
-</table>
+<br>
 
-<h2>Technical toolkit</h2>
+## What I've built
 
-<p align="center">
+<a href="https://github.com/Clash-Projects/LastWave-Native">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="𝗔𝘆𝘂𝘀𝗵 𝗞 technology stack" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="output/lastwave-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="output/lastwave-desktop-still.svg">
+  <source media="(max-width: 600px)" srcset="output/lastwave-mobile.svg">
+  <img src="output/lastwave-desktop.svg" width="100%" alt="LastWave, an open-source YouTube Music client for Android. I am a core maintainer and org owner at Clash-Projects.">
 </picture>
+</a>
+
+[Website](https://lastwave.clashprojects.in) · [Source](https://github.com/Clash-Projects/LastWave-Native) · [My merged pull requests](https://github.com/Clash-Projects/LastWave-Native/pulls?q=is%3Apr+is%3Amerged+author%3APyrexus)
+
+<br>
+
+<a href="https://github.com/Pyrexus/Quanta-Share-Android">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/quanta-mobile-dark.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/quanta-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/quanta-desktop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/quanta-desktop-light.svg">
+  <img src="assets/quanta-desktop-light.svg" width="100%" alt="Quanta, my biggest project: Quanta Share for Android, the Quanta Cloud backend and API, and the Quanta Search API for AI and RAG.">
+</picture>
+</a>
+
+[Download for Android](https://github.com/Pyrexus/Quanta-Share-Releases/releases/latest) · [Web app](https://quanta-share.100coldice.workers.dev) · [Android source](https://github.com/Pyrexus/Quanta-Share-Android) · [Cloud API docs](https://pyrexus.github.io/Quanta-Cloud-Docs/)
+
+<br>
+
+## More projects
+
+<p>
+<a href="https://github.com/Pyrexus/solaris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-solaris-dark.svg"><img src="assets/work-solaris-light.svg" width="410" alt="Solaris: A real-time solar system in the browser, with eight planets and 22 moons to fly between."></picture></a>
+<a href="https://github.com/Pyrexus/ironkey"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-ironkey-dark.svg"><img src="assets/work-ironkey-light.svg" width="410" alt="IronKey: A two-factor authenticator that stays offline. It never asks for internet permission."></picture></a>
+<a href="https://github.com/Pyrexus/dig-and-dash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dig-dark.svg"><img src="assets/work-dig-light.svg" width="410" alt="Dig &amp; Dash: A cave survival game with an AI companion. Play it in the browser, nothing to install."></picture></a>
+<a href="https://github.com/Pyrexus/Sentinal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-sentinel-dark.svg"><img src="assets/work-sentinel-light.svg" width="410" alt="Sentinel: A digital safety copilot. Paste a suspicious message and see what gives the scam away."></picture></a>
+<a href="https://github.com/Pyrexus/Chess-machine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-chess-dark.svg"><img src="assets/work-chess-light.svg" width="410" alt="Chess Vision: Point your phone at a real chess board and get the next move drawn on top of it."></picture></a>
+<a href="https://github.com/Pyrexus/financial-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-ledger-dark.svg"><img src="assets/work-ledger-light.svg" width="410" alt="Ledger: A daily book for currency trades. It saves offline and syncs when you reconnect."></picture></a>
+<a href="https://github.com/Pyrexus/Android-Cloud-Cluster"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-cluster-dark.svg"><img src="assets/work-cluster-light.svg" width="410" alt="Phone Cluster: An engineering handbook for turning ten discarded phones into a self-hosted cloud."></picture></a>
+<a href="https://github.com/Clash-Projects/LastWave-CLI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-cli-dark.svg"><img src="assets/work-cli-light.svg" width="410" alt="LastWave CLI: YouTube Music and your lossless library in the terminal. I'm the lead contributor."></picture></a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>35% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>30% of public code</sub></td>
-<td width="20%" align="center"><strong>Kotlin</strong><br /><sub>20% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
+**[See all my repositories](https://github.com/Pyrexus?tab=repositories)**
 
-<h2>Consistency signal</h2>
+**Try them live:** [Solaris](https://solaris-pyrexus.pages.dev) · [IronKey](https://pyrexus.github.io/ironkey/) · [Dig & Dash](https://dig-n-dash.100coldice.workers.dev) · [Sentinel](https://sentinel-digital-safety.100coldice.workers.dev) · [Chess Vision](https://chess-machine.100coldice.workers.dev/) · [Ledger](https://daily-ledger.100coldice.workers.dev) · [Phone Cluster](https://android-cloud-cluster.pages.dev)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=pyrexus&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F207449323%3Fu%3D6b857e9a7f4506f4292e96ed3507bf64cc25bfda%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="𝗔𝘆𝘂𝘀𝗵 𝗞 contribution activity" />
-</picture>
-</p>
+<br>
 
-<hr />
+## The bot family
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/pyrexus">GitHub</a></td>
-</tr>
-</table>
+Telegram bots I've written in Python and TypeScript.
 
-<p align="center"><sub>𝗔𝘆𝘂𝘀𝗵 𝗞 · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pyrexus">GitSkins</a></sub></p>
+| Bot | What it does |
+| :-- | :-- |
+| [**GitPulse**](https://github.com/Pyrexus/gitpulse) | GitHub issues, PRs, pushes and CI in your chat. Reply to comment. |
+| [**TG AI Userbot**](https://github.com/Pyrexus/tg-ai-userbot) | A serverless AI assistant with web search and encrypted sessions. |
+| [**Citadel**](https://github.com/Pyrexus/Citadel-Bot) | Group moderation, captcha, economy, games and AI chat. |
+| [**Bridge**](https://github.com/Pyrexus/telegram-bridge-bot) | Forwards DMs, media and voice, with replies both ways. |
+| [**Whisper**](https://github.com/Pyrexus/X-Whisper-Bot) | Private inline messages that only the right person can open. |
+| [**Navigator**](https://github.com/Pyrexus/tg-navigator) | Finds your chats and users with native pickers, and no database. |
+| [**QNA Counter**](https://github.com/Pyrexus/X-QNA-BOT) | Runs channel Q&amp;A sessions and keeps a live answer count. |
+| [**Session Gen**](https://github.com/Pyrexus/Session-Gen-Bot) | Generates Pyrogram and Telethon session strings. |
+
+<br>
+
+## Have something to build?
+
+Message me on [Telegram](https://t.me/pyrexus) or write to [100coldice@gmail.com](mailto:100coldice@gmail.com).
+
+<sub>The activity chart and LastWave numbers update daily from GitHub data. [See how it works](docs/MAINTENANCE.md)</sub>

@@ -12,6 +12,16 @@ The **Refresh public profile assets** workflow runs daily at **06:17 UTC**, supp
 
 Generated files live in `output/` on `main`. The publishing job commits only that directory, with the GitHub Actions bot as author, and skips an unchanged result. Source pushes triggered solely by generated files do not rerun the workflow. A failed refresh leaves the last successful files intact. All README visuals are repository-hosted; no third-party statistics or badge service is needed at viewing time.
 
+## Editorial artwork
+
+`scripts/build_editorial.py` draws the README artwork. Install its one dependency with `pip install uharfbuzz==0.57.0`.
+
+- **Hero:** the bars show weekly public contributions for the last 52 weeks from `output/profile.json`, on a square-root scale. The photo is `assets/photos/avatar.jpg`; replace that file when the GitHub avatar changes. Edit `ROLES` to change the rotating line.
+- **LastWave poster:** stars, release downloads, commits and merged pull requests come from the GitHub API and are saved to `output/lastwave.json`.
+- **Stack, buttons, Quanta poster and project cards:** these are static files in `assets/`. Edit `STACK`, `BUTTONS`, `QUANTA` or `PROJECTS` in the script, put screenshots in `assets/photos/`, then run the script.
+
+The daily workflow runs the script with `--daily`, which redraws only the hero and the LastWave poster. Files ending in `-still` are shown to readers who prefer reduced motion. The fonts, Anybody and Instrument Sans, are stored in `assets/fonts/` under the SIL Open Font License.
+
 ## Permissions and secrets
 
 The workflow's top-level permissions are empty. The generation job has `contents: read`; the publishing job has `contents: write`. Both use the repository-scoped `GITHUB_TOKEN` provided automatically by GitHub. There are **no custom secrets or personal access tokens to configure**. Third-party Actions are pinned to commit SHAs; Dependabot checks npm and GitHub Actions weekly.

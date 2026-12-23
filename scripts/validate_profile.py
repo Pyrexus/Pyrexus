@@ -47,13 +47,15 @@ def main():
         assert 0 <= cell["level"] <= 4
         assert (cell["level"] == 0) == (cell["count"] == 0)
     expected = ["overview-light.svg", "overview-dark.svg", "languages-light.svg", "languages-dark.svg", "activity-light.svg", "activity-dark.svg", "github-contribution-grid-snake.svg", "github-contribution-grid-snake-dark.svg"]
+    expected += [f"hero-{device}-{theme}{motion}.svg" for device in ("desktop", "mobile") for theme in ("light", "dark") for motion in ("", "-still")]
+    expected += [f"lastwave-{device}{motion}.svg" for device in ("desktop", "mobile") for motion in ("", "-still")]
     for filename in expected:
         assert (ROOT / "output" / filename).is_file(), filename
     svg_files = list((ROOT / "assets").rglob("*.svg")) + list((ROOT / "output").glob("*.svg"))
     for path in svg_files:
         document = element_tree.parse(path)
         assert document.getroot().tag == "{http://www.w3.org/2000/svg}svg", path
-        text = path.read_text()
+        text = re.sub(r"data:image/jpeg;base64,[A-Za-z0-9+/=]+", "", path.read_text())
         assert "<script" not in text.lower(), path
         assert not re.search(r'(?:href|src)\s*=\s*[\"\']\s*javascript:', text, re.IGNORECASE), path
         assert "NaN" not in text and "undefined" not in text, path
@@ -66,7 +68,7 @@ def main():
         parser.feed(text)
         references = parser.references + re.findall(r'\]\(([^\s)]+)\)', text)
         for reference in references:
-            if reference.startswith(("https://", "#")):
+            if reference.startswith(("https://", "mailto:", "#")):
                 continue
             assert not reference.startswith(("http://", "javascript:", "data:")), reference
             target = reference.split("#")[0]
