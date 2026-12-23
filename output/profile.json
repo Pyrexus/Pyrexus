@@ -4,7 +4,7 @@
   "scope": "verified-public-repositories-only",
   "statistics": {
     "public_repositories": 27,
-    "stars": 13,
+    "stars": 14,
     "forks": 1,
     "pull_requests": 196,
     "merged_pull_requests": 175
@@ -120,7 +120,7 @@
       "name": "lastwave-android-plugins",
       "url": "https://github.com/Pyrexus/lastwave-android-plugins",
       "language": null,
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "fork": false,
       "archived": false

@@ -5,7 +5,7 @@ Updated **2026-12-23 UTC** from GitHub's REST and GraphQL APIs.
 | Metric | Count |
 | :--- | ---: |
 | Public repositories owned by Pyrexus | 27 |
-| Stars on owned public repositories | 13 |
+| Stars on owned public repositories | 14 |
 | Forks of owned public repositories | 1 |
 | Public authored pull requests, all time | 196 |
 | Merged public authored pull requests, all time | 175 |
